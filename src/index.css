@@ -1,0 +1,129 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-image: linear-gradient(0deg,
+            rgba(195, 126, 34, 1) 0%,
+            rgba(234, 253, 45, 0.5) 100%);
+}
+
+.App {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    width: 100%;
+
+}
+
+.player {
+    display: block;
+    /* border: 2px solid red; */
+    background-image: linear-gradient(to bottom, violet, indigo);
+    margin: 0px auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: inset -6px -6px 12px rgba(0, 0, 0, 0, ),
+        inset 6px 6px 12px rgba(255, 255, 255, 0.4)
+}
+
+.player>h4 {
+    color: white;
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 500;
+    text-align: center;
+}
+
+.player>p {
+    color: #aaa;
+    font-size: 14px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.player>p span {
+    font-weight: 400;
+    width: fit-content;
+}
+
+.details .details__img {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.details .details__img img {
+    display: block;
+    margin: 30px auto;
+    object-fit: contain;
+    width: 100%;
+    /* border: 2px solid red; */
+    max-width: 250px;
+    border-radius: 50%;
+    box-shadow: 6px 6px 12px rgba(0, 0, 0, 0, ),
+         -6px -6px 12px rgba(255, 255, 255, 0.4);
+}
+
+.details .details__img:after {
+    content: "";
+    display: block;
+    position: absolute;
+    top: -25px;
+    left: -25px;
+    bottom: -25px;
+    right: -25;
+    border-radius: 50%;
+    border: 3px dashed rgba(234, 255, 0 );
+}
+.details .details__title{
+    color: #eee;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.details .details__artist{
+    color: #aaa;
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.control{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px;
+}
+.control .control__playButton{
+display: flex;
+margin: 0 30px;
+padding: 10px;
+border-radius: 50%;
+outline-width: 0;
+border: none;
+background-color: #ffce00;
+color: white;
+font-size: 20px;
+cursor: pointer;
+}
+.control .control__SkipBtn{
+    background: none;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    color: #000;
+    font-size: 15px;
+}
+audio{
+    opacity: 0.4;
+    outline-width: 0;
+    margin-bottom: 5px;
+    margin-top: -5px;
+}
+audio::-webkit-media-controls-play-button{
+    display: none;
+}
